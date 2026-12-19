@@ -1,0 +1,26 @@
+# Model weights & heavy artifacts (keep on Google Drive / HF Hub, not GitHub)
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+*.pkl
+*.npz
+*.npy
+*.tgz
+*.tar.gz
+*.zip
+
+# Datasets & caches
+datasets/
+local_datasets/
+hf_cache/
+CUB_200_2011/
+fgvc-aircraft-2013b/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.env

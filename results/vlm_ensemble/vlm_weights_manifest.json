@@ -1,0 +1,20 @@
+{
+  "clip_l14_datacomp": {
+    "model": "ViT-L-14",
+    "tag": "datacomp_xl_s13b_b90k",
+    "path": "/content/drive/MyDrive/OSR_VLM_Project/datasets/vlm_weights/clip_l14_datacomp/open_clip_pytorch_model.bin",
+    "size": 1710639109
+  },
+  "siglip_so400m": {
+    "model": "ViT-SO400M-14-SigLIP",
+    "tag": "webli",
+    "path": "/content/drive/MyDrive/OSR_VLM_Project/datasets/vlm_weights/siglip_so400m/open_clip_model.safetensors",
+    "size": 3509517656
+  },
+  "eva02_l14": {
+    "model": "EVA02-L-14",
+    "tag": "merged2b_s4b_b131k",
+    "path": "/content/drive/MyDrive/OSR_VLM_Project/datasets/vlm_weights/eva02_l14/open_clip_model.safetensors",
+    "size": 855584096
+  }
+}
